@@ -7,8 +7,8 @@ gwt {
     minHeapSize="1G"
 
     src = files(file("src/")) // Needs to be in front of "modules" below.
-    modules 'com.shilocity.pong.GdxDefinition'
-    devModules 'com.shilocity.pong.GdxDefinitionSuperdev'
+    modules 'dev.shilogic.pong.GdxDefinition'
+    devModules 'dev.shilogic.pong.GdxDefinitionSuperdev'
     project.webAppDirName = 'webapp'
 
     compiler {

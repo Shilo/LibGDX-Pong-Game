@@ -1,8 +1,8 @@
-package com.shilocity.pong.desktop;
+package dev.shilogic.pong.desktop;
 
 import com.badlogic.gdx.backends.lwjgl.LwjglApplication;
 import com.badlogic.gdx.backends.lwjgl.LwjglApplicationConfiguration;
-import com.shilocity.pong.PongGame;
+import dev.shilogic.pong.PongGame;
 
 public class DesktopLauncher {
 	public static final int VERSION_MAJOR = 0;

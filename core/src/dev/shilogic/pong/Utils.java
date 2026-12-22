@@ -1,4 +1,4 @@
-package com.shilocity.pong;
+package dev.shilogic.pong;
 
 import java.util.Random;
 

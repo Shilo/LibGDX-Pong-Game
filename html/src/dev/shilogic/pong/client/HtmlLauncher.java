@@ -1,9 +1,9 @@
-package com.shilocity.pong.client;
+package dev.shilogic.pong.client;
 
 import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.backends.gwt.GwtApplication;
 import com.badlogic.gdx.backends.gwt.GwtApplicationConfiguration;
-import com.shilocity.pong.PongGame;
+import dev.shilogic.pong.PongGame;
 
 public class HtmlLauncher extends GwtApplication {
 

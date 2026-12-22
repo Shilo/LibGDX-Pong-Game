@@ -1,4 +1,4 @@
-package com.shilocity.pong;
+package dev.shilogic.pong;
 
 import com.badlogic.gdx.graphics.Color;
 
